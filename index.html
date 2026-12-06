@@ -202,7 +202,7 @@ footer a{color:var(--teal-l)}
 </div>
 <div id="privacy">
 <h2>Privacy notice</h2>
-<p>We use the details you submit only to run the demo you asked for and to send up to two follow-up emails about it. We keep them for no more than 12 months, never sell them, and delete them on request. Data is processed by our email and automation providers on our behalf. To unsubscribe or ask for deletion, email us or use the link in any email.</p>
+<p>We use the details you submit only to run the demo you asked for and to send up to two follow-up emails about it. We keep them for no more than 12 months, never sell them, and delete them on request. Data is processed on our behalf by our hosting (Cloudflare), email (Brevo) and AI writing (Google Gemini) providers; text you submit to a demo is sent to the AI provider to write your reply or article. To unsubscribe or ask for deletion, email us or use the link in any email.</p>
 </div>
 </div>
 <div class="wrap"><p style="margin-top:24px">© 2026 Steady Engine</p></div>
@@ -211,8 +211,8 @@ footer a{color:var(--teal-l)}
 <script>
 /* ===== CONFIG: replace these once the backend is live ===== */
 const CONFIG = {
-  contentWebhook: "",   // n8n webhook URL for the Content Engine demo
-  leadWebhook: "",      // n8n webhook URL for the Lead Follow-up demo
+  contentWebhook: "https://steadyengine-forms.steadyengine2027.workers.dev/content",   // n8n webhook URL for the Content Engine demo
+  leadWebhook: "https://steadyengine-forms.steadyengine2027.workers.dev/lead",      // n8n webhook URL for the Lead Follow-up demo
   payContent: "",       // Stripe Payment Link: Content Engine deposit
   payLead: ""           // Stripe Payment Link: Lead Follow-up deposit
 };
