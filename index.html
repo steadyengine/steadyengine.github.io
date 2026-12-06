@@ -116,7 +116,7 @@ footer a{color:var(--teal-l)}
 <div class="demo">
 <p class="eyebrow" style="color:var(--teal-l)">Free live demo</p>
 <h3>Get a free sample article for your business</h3>
-<p>Enter your website. The engine reads it and emails you a ready-to-publish article with an image, usually within 10 minutes.</p>
+<p>Enter your website. The engine reads it and emails you a ready-to-publish article with an image, usually within 2 minutes.</p>
 <form data-form="content" novalidate>
 <div><label for="ce-name">Your first name</label><input id="ce-name" name="first_name" autocomplete="given-name" required></div>
 <div><label for="ce-email">Work email</label><input id="ce-email" name="email" type="email" autocomplete="email" required></div>
@@ -155,7 +155,7 @@ footer a{color:var(--teal-l)}
 <div class="demo">
 <p class="eyebrow" style="color:var(--blue-l)">Free live demo</p>
 <h3>Send a test enquiry and watch the reply arrive</h3>
-<p>Pretend you're one of your own customers. Check your inbox: a personal reply should land within about 60 seconds. That's the system your leads would get.</p>
+<p>Pretend you're one of your own customers. Check your inbox: a personal reply should land within about a minute. That's the system your leads would get.</p>
 <form data-form="lead" novalidate>
 <div><label for="lf-name">Your first name</label><input id="lf-name" name="first_name" autocomplete="given-name" required></div>
 <div><label for="lf-email">Email</label><input id="lf-email" name="email" type="email" autocomplete="email" required></div>
@@ -241,16 +241,16 @@ document.querySelectorAll('form[data-form]').forEach(function(form){
     data.page = location.href;
     var url = form.dataset.form === 'content' ? CONFIG.contentWebhook : CONFIG.leadWebhook;
     if (!url) { status.textContent = 'Demo coming online soon. Please check back shortly.'; return; }
-    btn.disabled = true; status.textContent = 'Sending…';
+    btn.disabled = true; status.textContent = form.dataset.form === 'content' ? 'Writing your article… this usually takes 30–90 seconds. Please keep this page open.' : 'Writing your personal reply… this usually takes 15–60 seconds. Please keep this page open.';
     try {
       var r = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
       if (!r.ok) throw new Error(r.status);
       status.textContent = form.dataset.form === 'content'
-        ? 'Done. Your sample article is being written. Check your inbox in about 10 minutes (and your spam folder).'
-        : 'Sent. Check your inbox: your personal reply should arrive within about 60 seconds.';
+        ? 'Done! Your sample article is in your inbox now (check Promotions or Spam if you cannot see it).'
+        : 'Done! Your personal reply is in your inbox now (check Promotions or Spam if you cannot see it).';
       form.reset();
     } catch (err) {
-      status.textContent = 'Something went wrong. Please try again in a minute.';
+      status.textContent = 'Our AI writer is busy right now. Please try again in a couple of minutes.';
     } finally { btn.disabled = false; }
   });
 });
