@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steady Engine | Content and Lead Automation for UK Businesses</title>
+<meta name="description" content="Two done-for-you AI automation systems for UK businesses: a Content Engine that publishes for you, and a Lead Follow-up System that replies to every enquiry in minutes. No calls needed.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#121417;--ground:#F6F5F1;--muted:#4A4F55;--line:#E2E0D8;--teal:#0E7C6B;--teal-d:#0A5C50;--teal-l:#7FE0CF;--blue:#1D4ED8;--blue-l:#A9C1FF;--card:#FFFFFF}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--ground);line-height:1.6}
+h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:var(--teal)}a:hover{color:var(--teal-d)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.btn{display:inline-block;padding:15px 22px;border-radius:8px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font:600 16px Inter,sans-serif;min-height:48px}
+.btn-teal{background:var(--teal);color:#fff}.btn-teal:hover{background:var(--teal-d);color:#fff}
+.btn-blue{background:var(--blue);color:#fff}.btn-blue:hover{background:#1A3FB0;color:#fff}
+.btn-ghost{border:1px solid #5B6168;color:#F6F5F1}.btn-ghost:hover{color:#fff;border-color:#fff}
+.eyebrow{margin:0;font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:13px}
+header{background:var(--ink);color:var(--ground)}
+nav{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:20px 0}
+.logo{font:700 20px 'Space Grotesk',sans-serif;color:#fff;text-decoration:none}.logo span{color:var(--teal-l)}
+.navlinks{display:flex;flex-wrap:wrap;gap:22px;align-items:center}.navlinks a{color:#E5E7EA;text-decoration:none}
+.hero{padding:64px 0 88px;display:grid;gap:22px}
+.hero h1{font-size:clamp(38px,6vw,68px);max-width:880px}
+.hero p.lead{font-size:20px;color:#D5D8DC;max-width:700px;margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+.chips li{border:1px solid #3A4046;border-radius:999px;padding:6px 14px;font-size:14px;color:#D5D8DC}
+.pick{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:10px}
+.pick a{display:block;background:#1B1F24;border:1px solid #30363D;border-radius:14px;padding:22px;text-decoration:none;color:#F6F5F1}
+.pick a:hover{border-color:var(--teal-l)}
+.pick strong{display:block;font:700 22px 'Space Grotesk',sans-serif;margin-bottom:4px}
+.offer{padding:88px 0;border-bottom:1px solid var(--line)}
+.offer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:40px;align-items:start}
+.offer h2{font-size:clamp(32px,4.4vw,46px);margin:10px 0 14px}
+.offer p.sub{font-size:18px;color:var(--muted);margin:0 0 20px}
+.list{margin:0 0 24px;padding-left:20px}.list li{margin-bottom:8px}
+.steps{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:14px;font-weight:500}
+.steps li::before{content:counter(s) ". ";font-weight:700}
+.price{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:16px}
+.price .big{font:700 30px 'Space Grotesk',sans-serif}.price .small{color:var(--muted);font-size:15px}
+.demo{background:var(--ink);color:var(--ground);border-radius:18px;padding:28px}
+.demo h3{font-size:24px;margin:8px 0 8px}.demo p{color:#C9CDD2;margin:0 0 18px}
+form{display:grid;gap:12px}
+label{font-size:14px;font-weight:600;color:#E5E7EA}
+input,textarea,select{width:100%;padding:12px 14px;border-radius:8px;border:1px solid #3A4046;background:#0E1013;color:#fff;font:16px Inter,sans-serif}
+input:focus,textarea:focus{outline:2px solid var(--teal-l);outline-offset:1px}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:#C9CDD2;font-weight:400}
+.consent input{width:auto;margin-top:4px}
+.hp{position:absolute;left:-9999px}
+.status{font-size:15px;min-height:1.4em;color:var(--teal-l)}
+.lead-offer .eyebrow{color:var(--blue)}.lead-offer .demo{background:#0F1B3D}
+.lead-offer .demo input,.lead-offer .demo textarea{background:#0A1330;border-color:#2B3A6B}
+.lead-offer .status{color:var(--blue-l)}
+.process{padding:88px 0}
+.process ol{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.process li{border-top:3px solid var(--teal);padding-top:14px}.process li b{display:block;font-size:18px}
+.faq{padding:0 0 88px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:10px}
+.faq summary{font-weight:600;cursor:pointer}
+footer{background:#0B0D0F;color:#A9AFB6;font-size:14px;padding:40px 0}
+footer h2{font-size:18px;color:#fff;margin-bottom:8px}
+footer a{color:var(--teal-l)}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<nav aria-label="Main">
+<a class="logo" href="#top">Steady<span>Engine</span></a>
+<div class="navlinks">
+<a href="#content-engine">Content Engine</a>
+<a href="#lead-followup">Lead Follow-up</a>
+<a href="#how">How it works</a>
+<a href="#faq">FAQ</a>
+</div>
+</nav>
+<section class="hero" id="top">
+<p class="eyebrow" style="color:var(--teal-l)">Done-for-you AI automation · UK</p>
+<h1>Your marketing and follow-up, running on autopilot.</h1>
+<p class="lead">Two ready-made systems for UK businesses. Pick the one you need, try it free in under two minutes, and get it set up for you. Everything happens online, with no calls or meetings.</p>
+<ul class="chips" aria-label="Key facts"><li>Fixed prices</li><li>Live in 7–14 days</li><li>You approve everything</li><li>You own it all</li></ul>
+<div class="pick">
+<a href="#content-engine"><strong>Content Engine →</strong>Articles, images and social posts published for you, every week.</a>
+<a href="#lead-followup"><strong>Lead Follow-up System →</strong>Every enquiry gets a personal reply in minutes, day or night.</a>
+</div>
+</section>
+</div>
+</header>
+
+<main>
+<!-- OFFER 1 -->
+<section class="offer" id="content-engine" aria-labelledby="ce-title">
+<div class="wrap offer-grid">
+<div>
+<p class="eyebrow" style="color:var(--teal)">Offer 1</p>
+<h2 id="ce-title">Content Engine</h2>
+<p class="sub">Stay visible on Google and LinkedIn without writing a word. Articles in your voice, with images, published on a schedule you control.</p>
+<ul class="list">
+<li>Articles about your services, written in your tone of voice</li>
+<li>A custom image for every article</li>
+<li>Each article turned into LinkedIn posts and a short email</li>
+<li>Published to WordPress, Webflow, LinkedIn and others</li>
+<li>Optional approval: nothing goes live until you click "approve"</li>
+</ul>
+<ol class="steps" aria-label="How the Content Engine works"><li>Topic picked</li><li>Article drafted</li><li>Image created</li><li>You approve</li><li>Published and shared</li></ol>
+<div class="price">
+<div class="big">£750 <span class="small">one-off setup</span></div>
+<div class="small">Then £150/month for running costs, monitoring and fixes. Cancel any time.</div>
+</div>
+<a class="btn btn-teal" href="#" data-pay="content">Start now: pay 50% deposit (£375)</a>
+</div>
+<div class="demo">
+<p class="eyebrow" style="color:var(--teal-l)">Free live demo</p>
+<h3>Get a free sample article for your business</h3>
+<p>Enter your website. The engine reads it and emails you a ready-to-publish article with an image, usually within 10 minutes.</p>
+<form data-form="content" novalidate>
+<div><label for="ce-name">Your first name</label><input id="ce-name" name="first_name" autocomplete="given-name" required></div>
+<div><label for="ce-email">Work email</label><input id="ce-email" name="email" type="email" autocomplete="email" required></div>
+<div><label for="ce-site">Your website</label><input id="ce-site" name="website" type="url" placeholder="https://" required></div>
+<div><label for="ce-topic">Topic (optional)</label><input id="ce-topic" name="topic" placeholder="Leave blank and we'll pick one"></div>
+<input class="hp" name="company_fax" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label class="consent"><input type="checkbox" name="consent" required> I agree to receive my sample by email and up to two short follow-up emails about this service. I can unsubscribe at any time. See the <a href="#privacy">privacy notice</a>.</label>
+<button class="btn btn-teal" type="submit">Send me my free article</button>
+<p class="status" role="status" aria-live="polite"></p>
+</form>
+</div>
+</div>
+</section>
+
+<!-- OFFER 2 -->
+<section class="offer lead-offer" id="lead-followup" aria-labelledby="lf-title">
+<div class="wrap offer-grid">
+<div>
+<p class="eyebrow">Offer 2</p>
+<h2 id="lf-title">Lead Follow-up System</h2>
+<p class="sub">Most enquiries go to whoever replies first. This system replies to every lead in minutes, with a personal message, even at 10pm.</p>
+<ul class="list">
+<li>Instant, personalised reply to website forms, emails and ad leads</li>
+<li>Every lead saved to your CRM or a Google Sheet automatically</li>
+<li>Booking link and appointment reminders</li>
+<li>Polite follow-ups until the lead replies, then it stops</li>
+<li>Weekly email report: leads in, replies and bookings</li>
+</ul>
+<ol class="steps" aria-label="How the Lead Follow-up System works"><li>Enquiry arrives</li><li>Personal reply sent</li><li>Lead logged</li><li>Booking link</li><li>Follow-ups</li></ol>
+<div class="price">
+<div class="big">£600 <span class="small">one-off setup</span></div>
+<div class="small">Then £100/month for running costs, monitoring and fixes. Cancel any time.</div>
+</div>
+<a class="btn btn-blue" href="#" data-pay="lead">Start now: pay 50% deposit (£300)</a>
+</div>
+<div class="demo">
+<p class="eyebrow" style="color:var(--blue-l)">Free live demo</p>
+<h3>Send a test enquiry and watch the reply arrive</h3>
+<p>Pretend you're one of your own customers. Check your inbox: a personal reply should land within about 60 seconds. That's the system your leads would get.</p>
+<form data-form="lead" novalidate>
+<div><label for="lf-name">Your first name</label><input id="lf-name" name="first_name" autocomplete="given-name" required></div>
+<div><label for="lf-email">Email</label><input id="lf-email" name="email" type="email" autocomplete="email" required></div>
+<div><label for="lf-biz">What does your business do?</label><input id="lf-biz" name="business" placeholder="e.g. letting agent in Leeds" required></div>
+<div><label for="lf-msg">Your test enquiry</label><textarea id="lf-msg" name="message" rows="3" placeholder="e.g. Hi, do you have availability next week?" required></textarea></div>
+<input class="hp" name="company_fax" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label class="consent"><input type="checkbox" name="consent" required> I agree to receive the demo reply and up to two short follow-up emails about this service. I can unsubscribe at any time. See the <a href="#privacy">privacy notice</a>.</label>
+<button class="btn btn-blue" type="submit">Send test enquiry</button>
+<p class="status" role="status" aria-live="polite"></p>
+</form>
+</div>
+</div>
+</section>
+
+<section class="process" id="how" aria-labelledby="how-title">
+<div class="wrap">
+<h2 id="how-title" style="font-size:clamp(30px,4vw,42px)">How it works, with no calls</h2>
+<ol>
+<li><b>1. Try the free demo</b>See the system work for your business first.</li>
+<li><b>2. Pay the deposit online</b>Secure card payment. Fixed price, no surprises.</li>
+<li><b>3. Fill in a 10-minute brief</b>An online form covers your tone, services and tools.</li>
+<li><b>4. Review and go live</b>Within 7–14 days you get a short walkthrough video. Approve it, pay the balance, and it goes live.</li>
+</ol>
+</div>
+</section>
+
+<section class="faq" id="faq" aria-labelledby="faq-title">
+<div class="wrap">
+<h2 id="faq-title" style="font-size:clamp(30px,4vw,42px);margin-bottom:24px">Questions</h2>
+<details><summary>Do I need a call or a meeting?</summary><p>No. Everything is handled through the demo, the online brief and email. If you have a question, reply to any email and you'll get a written answer.</p></details>
+<details><summary>Do I need technical skills?</summary><p>No. You'll be asked to give access to the tools you already use, such as your website or email. Step-by-step instructions are included.</p></details>
+<details><summary>Will the content sound like AI?</summary><p>The engine is set up with your tone, services and examples, and you can approve every piece before it goes live.</p></details>
+<details><summary>Who owns the system?</summary><p>You do. It's built in your accounts, and you can cancel the monthly plan at any time.</p></details>
+<details><summary>What if I'm not happy?</summary><p>If you don't approve the finished system, you get your deposit back. Nothing goes live without your approval.</p></details>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap" style="display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">
+<div>
+<h2>Steady Engine</h2>
+<p>Content and lead automation for UK businesses.<br>A UK sole-trader business.<br>Contact: <a href="mailto:steadyengine2027@gmail.com">steadyengine2027@gmail.com</a></p>
+</div>
+<div id="privacy">
+<h2>Privacy notice</h2>
+<p>We use the details you submit only to run the demo you asked for and to send up to two follow-up emails about it. We keep them for no more than 12 months, never sell them, and delete them on request. Data is processed by our email and automation providers on our behalf. To unsubscribe or ask for deletion, email us or use the link in any email.</p>
+</div>
+</div>
+<div class="wrap"><p style="margin-top:24px">© 2026 Steady Engine</p></div>
+</footer>
+
+<script>
+/* ===== CONFIG: replace these once the backend is live ===== */
+const CONFIG = {
+  contentWebhook: "",   // n8n webhook URL for the Content Engine demo
+  leadWebhook: "",      // n8n webhook URL for the Lead Follow-up demo
+  payContent: "",       // Stripe Payment Link: Content Engine deposit
+  payLead: ""           // Stripe Payment Link: Lead Follow-up deposit
+};
+/* ========================================================== */
+document.querySelectorAll('[data-pay]').forEach(function(a){
+  var url = a.dataset.pay === 'content' ? CONFIG.payContent : CONFIG.payLead;
+  if (url) { a.href = url; a.rel = 'noopener'; }
+  else { a.addEventListener('click', function(e){ e.preventDefault(); alertBox(a, 'Online payment opens shortly. Try the free demo for now and we will email you the link.'); }); }
+});
+function alertBox(el, msg){
+  var p = el.nextElementSibling;
+  if (!p || !p.classList.contains('status')) { p = document.createElement('p'); p.className = 'status'; p.setAttribute('role','status'); p.style.color = 'var(--muted)'; el.after(p); }
+  p.textContent = msg;
+}
+document.querySelectorAll('form[data-form]').forEach(function(form){
+  form.addEventListener('submit', async function(e){
+    e.preventDefault();
+    var status = form.querySelector('.status');
+    var btn = form.querySelector('button[type=submit]');
+    if (!form.checkValidity()) { status.textContent = 'Please fill in every required field and tick the consent box.'; return; }
+    var data = Object.fromEntries(new FormData(form).entries());
+    if (data.company_fax) return; // spam trap
+    delete data.company_fax;
+    data.offer = form.dataset.form;
+    data.submitted_at = new Date().toISOString();
+    data.page = location.href;
+    var url = form.dataset.form === 'content' ? CONFIG.contentWebhook : CONFIG.leadWebhook;
+    if (!url) { status.textContent = 'Demo coming online soon. Please check back shortly.'; return; }
+    btn.disabled = true; status.textContent = 'Sending…';
+    try {
+      var r = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
+      if (!r.ok) throw new Error(r.status);
+      status.textContent = form.dataset.form === 'content'
+        ? 'Done. Your sample article is being written. Check your inbox in about 10 minutes (and your spam folder).'
+        : 'Sent. Check your inbox: your personal reply should arrive within about 60 seconds.';
+      form.reset();
+    } catch (err) {
+      status.textContent = 'Something went wrong. Please try again in a minute.';
+    } finally { btn.disabled = false; }
+  });
+});
+</script>
+</body>
+</html>
